@@ -11,8 +11,9 @@ By solving these problems, you'll become familiar with key MATLAB functions such
 * **Plotting functions:** `linspace`, `plot`, `xlabel`, `ylabel`, `title`
 
 You'll also explore topics like syntax, arrays, and how to create user-defined functions in MATLAB.
+
 Feel free to ask questions or share your thoughts in the comments—I’d love to hear from you!
 
-[Youtube Tutorial](https://www.youtube.com/playlist?list=PLEwHUgzXv4Qs9K5vVLK0XGt8LO-TvXjp4)
+[Youtube Tutorial]
 
-![matlab_NT](https://github.com/user-attachments/assets/94fe9723-f3e1-4642-af0b-bf6144eb34b7)
+![matlab_NT](https://www.youtube.com/playlist?list=PLEwHUgzXv4Qs9K5vVLK0XGt8LO-TvXjp4)
