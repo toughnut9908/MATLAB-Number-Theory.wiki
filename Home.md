@@ -2,7 +2,7 @@
 
 # 🔢 MATLAB Number Theory Problems
 
-This repository contains easy-to-follow Number Theory problems solved using MATLAB—perfect for beginners! Each code starts with core concept explanations, making it both a learning resource for Number Theory and a practical guide to MATLAB._``_
+This repository contains easy-to-follow Number Theory problems solved using MATLAB—perfect for beginners! Each code starts with core concept explanations, making it both a learning resource for Number Theory and a practical guide to MATLAB.
 
 By solving these problems, you'll become familiar with key MATLAB functions such as:
 
