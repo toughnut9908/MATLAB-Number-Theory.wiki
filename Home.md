@@ -6,9 +6,9 @@ This repository contains easy-to-follow Number Theory problems solved using MATL
 
 By solving these problems, you'll become familiar with key MATLAB functions such as:
 
-> **Basic functions:** `input`, `fix`, `for`, `while`, `if`, `disp`, `fprintf`, `isempty`, `error`
-> **Mathematical functions:** `sum`, `mod`, `gcd`, `isprime`, `powermod`
-> **Plotting functions:** `linspace`, `plot`, `xlabel`, `ylabel`, `title`
+* **Basic functions:** `input`, `fix`, `for`, `while`, `if`, `disp`, `fprintf`, `isempty`, `error`
+* **Mathematical functions:** `sum`, `mod`, `gcd`, `isprime`, `powermod`
+* **Plotting functions:** `linspace`, `plot`, `xlabel`, `ylabel`, `title`
 You'll also explore topics like syntax, arrays, and how to create user-defined functions in MATLAB.
 
 Feel free to ask questions or share your thoughts in the comments—I’d love to hear from you!
